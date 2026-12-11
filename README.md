@@ -1,69 +1,96 @@
-<!-- HEADER -->
 <div align="center">
 
-```
-███████╗██████╗  █████╗ ███╗   ██╗ ██████╗██╗  ██╗
-██╔════╝██╔══██╗██╔══██╗████╗  ██║██╔════╝██║ ██╔╝
-█████╗  ██████╔╝███████║██╔██╗ ██║██║     █████╔╝ 
-██╔══╝  ██╔══██╗██╔══██║██║╚██╗██║██║     ██╔═██╗ 
-██║     ██║  ██║██║  ██║██║ ╚████║╚██████╗██║  ██╗
-╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝╚═╝  ╚═╝
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2200&pause=600&color=3FB950&multiline=true&width=520&height=120&lines=%24+whoami;franck-valmont+%E2%80%94+full-stack+%26+iot+engineer;%24+ls+~%2Finterests;web++iot++genai++cloud" alt="$ whoami"/>
 
-### Full-Stack Web Engineer
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Franck_Valmont-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/franck-valmont/)
-[![Email](https://img.shields.io/badge/Email-valmont.franck@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:valmont.franck@gmail.com)
-[![Location](https://img.shields.io/badge/📍_Lille,_France-Open_to_work-22c55e?style=for-the-badge)](#)
+[![Portfolio](https://img.shields.io/badge/portfolio-franckvalmont.fr-0d1117?style=flat-square&logo=googlechrome&logoColor=3FB950)](https://franckvalmont.fr)
+[![LinkedIn](https://img.shields.io/badge/linkedin-franck--valmont-0d1117?style=flat-square&logo=linkedin&logoColor=3FB950)](https://www.linkedin.com/in/franck-valmont/)
+[![Email](https://img.shields.io/badge/contact@franckvalmont.com-0d1117?style=flat-square&logo=maildotru&logoColor=3FB950)](mailto:contact@franckvalmont.com)
+[![Location](https://img.shields.io/badge/La_Réunion_·_France-0d1117?style=flat-square&logo=googlemaps&logoColor=3FB950)](#)
 
 </div>
 
----
+### `> about`
 
-## 🧠 About
- 
-Graduate engineer from **JUNIA ISEN Lille**, I'm a **Full-Stack web developer**.
- 
-I design and develop:
-- full-stack web applications
-- scalable REST APIs and backend systems
-- modern frontend interfaces
-- containerized and deployable applications
-   
-During my internship at **BPCE-SI**, I contributed to the design and deployment of internal chatbot solutions using the **MCP protocol**.
- 
-I build things that work. Fast. And that adapt.
- 
-```python
-franck = {
-    "title":     "Full-Stack Web Engineer · Generative AI · IoT",
-    "backend":   ["FastAPI", "Django REST Framework", "Spring Boot"],
-    "frontend":  ["React", "Next.js", "Vue.js", "Node.js", "TailwindCSS", "Shadcn UI", "Angular"],
-    "languages": ["Python", "TypeScript", "JavaScript", "C/C++", "Java"],
-    "infra":     ["Docker", "Podman", "GitHub Actions"],
-    "databases": ["PostgreSQL", "SQLite", "MongoDB"],
-    "GenAI":     ["LLM", "MCP Protocol", "Langchain", "RAG"],
-    "IoT":       ["MQTT", "LoRaWAN", "Sigfox", "Raspberry Pi", "Arduino", "Node-RED"],
-    "currently": "Open to work 🟢"
-}
+I'm Franck, a full-stack & IoT engineer from **La Réunion**, graduated from **JUNIA ISEN Lille**.
+
+My roots are in **IoT**: sensors, radio networks like LoRaWAN and Sigfox, MQTT brokers. Today I mostly build **full-stack web applications**, from the data model to the interface, and I deploy them myself.
+
+```text
+what I enjoy
+├── designing clean REST APIs and solid data models
+├── building interfaces that stay simple to use
+├── self-hosting my projects on my own VPS (Podman, Traefik)
+└── connecting the physical world to the web
 ```
 
----
+```text
+path
+├── freelance
+│   └── web development for clients
+├── BPCE-SI · Information Systems Technology Developer
+│   ├── secure MCP demonstrator · Python, FastMCP, Keycloak / OAuth2
+│   ├── chatbot and AI agent prototyping
+│   ├── containerized deployment on Linux servers · Docker, Podman
+│   └── generative AI workshops for business teams (DREDA, IAKATHON)
+│       and user support on Innolab, the internal innovation and POC platform
+└── IO Connect Solutions
+    └── IoT application solutions · MQTT · LoRaWAN · Sigfox
+```
 
-## 🚀 Featured Projects
+### `> projects`
 
-| Project | Stack | Description |
-|---------|-------|-------------|
-| 🏆 **[Coupe-Universite-UCL-2026](https://github.com/Franck1vlt/Coupe-Universite-UCL-2026)** | TypeScript · FastAPI · SQLite | University tournament management platform (SSE live scoring, bracket automation) |
-| 🤖 **[chatbot-ia](https://github.com/Franck1vlt/chatbot-ia)** | Python · RAG · LangChain · Langfuse | Specialized chatbot using the Langchain and Langfuse |
-| 🧬 **[rag-genai-app](https://github.com/Franck1vlt/rag-genai-app)** | Python · LangChain · Langfuse | RAG application with LLM observability via Langfuse |
-| 📡 **[iot-data-pipeline](https://github.com/Franck1vlt/iot-data-pipeline)** | TypeScript · MQTT | IoT sensor simulation → real-time dashboard |
-| 🛒 **[shop-django-rest-framework](https://github.com/Franck1vlt/shop-django-rest-framework)** | Python · Django | E-commerce REST API built with Django REST Framework |
-| 🚗 **[parkyn](https://github.com/Franck1vlt/Parkyn)** | Spring Boot · Angular · PostgreSQL · Docker · Nginx | Gestion de flotte de véhicules et de réservations |
+| Project | Description | Stack |
+|---|---|---|
+| [**Parkyn**](https://github.com/Franck1vlt/Parkyn) | Fleet and vehicle booking management | Spring Boot · Angular · PostgreSQL · Docker |
+| [**Coupe-Universite-UCL-2026**](https://github.com/Franck1vlt/Coupe-Universite-UCL-2026) | Tournament platform with SSE live scoring and bracket automation | TypeScript · FastAPI · SQLite |
+| [**iot-data-pipeline**](https://github.com/Franck1vlt/iot-data-pipeline) | IoT sensor simulation to real-time dashboard | TypeScript · MQTT |
+| [**rag-genai-app**](https://github.com/Franck1vlt/rag-genai-app) | RAG application with LLM observability | Python · LangChain · Langfuse |
+| [**chatbot-ia**](https://github.com/Franck1vlt/chatbot-ia) | Specialized RAG chatbot | Python · LangChain · Langfuse |
+| [**shop-django-rest-framework**](https://github.com/Franck1vlt/shop-django-rest-framework) | E-commerce REST API | Python · Django REST Framework |
 
----
+<details>
+<summary><b>Lire en français</b></summary>
 
-## 🛠️ Tech Stack
+<br/>
+
+Je suis Franck, ingénieur full-stack & IoT réunionnais, diplômé de **JUNIA ISEN Lille**.
+
+Je viens de l'**IoT** : capteurs, réseaux radio comme LoRaWAN et Sigfox, brokers MQTT. Aujourd'hui je développe surtout des **applications web full-stack**, du modèle de données jusqu'à l'interface, et je les déploie moi-même.
+
+```text
+ce que j'aime
+├── concevoir des API REST propres et des modèles de données solides
+├── construire des interfaces qui restent simples à utiliser
+├── héberger mes projets sur mon propre VPS (Podman, Traefik)
+└── relier le monde physique au web
+```
+
+```text
+parcours
+├── freelance
+│   └── développement web pour des clients
+├── BPCE-SI · Développeur Technologies du SI
+│   ├── démonstrateur MCP sécurisé · Python, FastMCP, Keycloak / OAuth2
+│   ├── prototypage de chatbots et d'agents IA
+│   ├── déploiement conteneurisé sur serveur Linux · Docker, Podman
+│   └── ateliers et sensibilisations à l'IA générative (DREDA, IAKATHON)
+│       et accompagnement des utilisateurs d'Innolab, plateforme d'innovation et de POC
+└── IO Connect Solutions
+    └── solutions applicatives IoT · MQTT · LoRaWAN · Sigfox
+```
+
+| Projet | Description |
+|---|---|
+| [**Parkyn**](https://github.com/Franck1vlt/Parkyn) | Gestion de flotte de véhicules et de réservations |
+| [**Coupe-Universite-UCL-2026**](https://github.com/Franck1vlt/Coupe-Universite-UCL-2026) | Plateforme de tournoi : scores en direct (SSE) et tableaux automatiques |
+| [**iot-data-pipeline**](https://github.com/Franck1vlt/iot-data-pipeline) | Simulation de capteurs IoT vers un tableau de bord temps réel |
+| [**rag-genai-app**](https://github.com/Franck1vlt/rag-genai-app) | Application RAG avec observabilité des LLM |
+| [**chatbot-ia**](https://github.com/Franck1vlt/chatbot-ia) | Chatbot RAG spécialisé |
+| [**shop-django-rest-framework**](https://github.com/Franck1vlt/shop-django-rest-framework) | API REST e-commerce |
+
+</details>
+
+### `> stack`
 
 <div align="center">
 
@@ -82,13 +109,12 @@ franck = {
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![ShadcnUI](https://img.shields.io/badge/Shadcn_UI-000000?style=flat-square&logo=shadcnui&logoColor=white)
 
-
 **Backend**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Django Rest Framework](https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/springboot-000000?style=flat-square&logo=springboot&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-000000?style=flat-square&logo=springboot&logoColor=white)
 
 **DevOps & Infra**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -119,28 +145,15 @@ franck = {
 
 </div>
 
----
+### `> stats`
 
-## 📊 GitHub Stats
- 
 <div align="center">
- 
-![Franck's GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Franck1vlt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
- 
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Franck1vlt&layout=compact&theme=tokyonight&hide_border=true)
- 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Franck1vlt&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)
- 
-</div>
 
----
- 
-<div align="center">
- 
-**Open to work · Available immediately · Lille & Remote**
- 
-*"Full-Stack engineering focused on scalable and production-ready systems."*
- 
+<img height="165" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+<img height="165" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com/?user=Franck1vlt&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub streak"/>
+
 ![Profile views](https://komarev.com/ghpvc/?username=Franck1vlt&color=6366f1&style=flat-square)
- 
+
 </div>
